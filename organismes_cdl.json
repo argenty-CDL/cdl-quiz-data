@@ -1,0 +1,235 @@
+[
+  {
+    "id": "org_01",
+    "nom": "LEC",
+    "typeActeur": "Organisme spécialisé en séjours linguistiques",
+    "publicsPrincipaux": [
+      "Collégiens (11–14 ans)",
+      "Lycéens (15–18 ans)"
+    ],
+    "publicsSecondaires": [
+      "Enfants (6–10 ans)",
+      "Étudiants et jeunes adultes (18–25 ans)"
+    ],
+    "formatsPrincipaux": [
+      "Séjour en groupe accompagné",
+      "Colonie linguistique",
+      "Summer camp / campus international",
+      "École de langue à l'étranger",
+      "Immersion en famille",
+      "Séjour chez le professeur",
+      "Préparation d'examen",
+      "Séjour sur mesure"
+    ],
+    "formatsSecondaires": [],
+    "langues": [
+      "Anglais",
+      "Espagnol",
+      "Allemand"
+    ],
+    "destinations": [
+      "Angleterre",
+      "Irlande",
+      "Malte",
+      "États-Unis",
+      "Canada",
+      "Australie",
+      "Espagne",
+      "Allemagne",
+      "France",
+      "Écosse",
+      "Pays de Galles",
+      "Grèce"
+    ],
+    "positionnementBudget": [
+      "Accessible / entrée de gamme",
+      "Milieu de gamme",
+      "Premium / haut de gamme"
+    ],
+    "promesse": "Progresser en langue, gagner en confiance, s'ouvrir au monde — depuis plus de 50 ans."
+  },
+  {
+    "id": "org_02",
+    "nom": "Kaplan International Languages",
+    "typeActeur": "École de langue",
+    "publicsPrincipaux": [
+      "Lycéens (15–18 ans)",
+      "Étudiants et jeunes adultes (18–25 ans)",
+      "Adultes (26 ans et plus)",
+      "Professionnels (26 ans et plus)"
+    ],
+    "publicsSecondaires": [
+      "Enfants (6–10 ans)",
+      "Collégiens (11–14 ans)",
+      "Seniors (55 ans et plus)"
+    ],
+    "formatsPrincipaux": [
+      "École de langue à l'étranger",
+      "Immersion en famille",
+      "Semestre / année scolaire à l'étranger",
+      "Préparation d'examen",
+      "Séjour sur mesure"
+    ],
+    "formatsSecondaires": [
+      "Séjour en groupe accompagné",
+      "Colonie linguistique",
+      "Summer camp / campus international",
+      "Voyage scolaire linguistique"
+    ],
+    "langues": [
+      "Anglais",
+      "Allemand"
+    ],
+    "destinations": [
+      "Angleterre",
+      "Irlande",
+      "États-Unis",
+      "Canada",
+      "Allemagne",
+      "Écosse"
+    ],
+    "positionnementBudget": [
+      "Milieu de gamme",
+      "Premium / haut de gamme"
+    ],
+    "promesse": "Progresser rapidement en langue tout en vivant une expérience internationale enrichissante et inoubliable."
+  },
+  {
+    "id": "org_03",
+    "nom": "EF Education First",
+    "typeActeur": "Organisme spécialisé en séjours linguistiques",
+    "publicsPrincipaux": [
+      "Enfants (6–10 ans)",
+      "Collégiens (11–14 ans)",
+      "Lycéens (15–18 ans)",
+      "Étudiants et jeunes adultes (18–25 ans)",
+      "Adultes (26 ans et plus)",
+      "Professionnels (26 ans et plus)",
+      "Seniors (55 ans et plus)"
+    ],
+    "publicsSecondaires": [],
+    "formatsPrincipaux": [
+      "Séjour en groupe accompagné",
+      "Summer camp / campus international",
+      "École de langue à l'étranger",
+      "Semestre / année scolaire à l'étranger",
+      "Préparation d'examen",
+      "Work & Study / stage / au pair"
+    ],
+    "formatsSecondaires": [
+      "Colonie linguistique",
+      "Séjour sur mesure",
+      "Voyage scolaire linguistique"
+    ],
+    "langues": [
+      "Anglais",
+      "Espagnol",
+      "Allemand",
+      "Italien",
+      "Japonais",
+      "Coréen",
+      "Chinois"
+    ],
+    "destinations": [
+      "Angleterre",
+      "Irlande",
+      "Malte",
+      "États-Unis",
+      "Canada",
+      "Australie",
+      "Nouvelle-Zélande",
+      "Afrique du Sud",
+      "Espagne",
+      "Allemagne",
+      "Italie",
+      "Japon",
+      "Corée du Sud",
+      "Pays de Galles",
+      "Singapour"
+    ],
+    "positionnementBudget": [
+      "Milieu de gamme",
+      "Premium / haut de gamme"
+    ],
+    "promesse": "Apprendre une langue et découvrir le monde dans 50 destinations, pour tous les âges et tous les niveaux."
+  },
+  {
+    "id": "org_04",
+    "nom": "Prépa-Langues",
+    "typeActeur": "Organisme spécialisé en séjours linguistiques",
+    "publicsPrincipaux": [
+      "Lycéens (15–18 ans)",
+      "Étudiants et jeunes adultes (18–25 ans)"
+    ],
+    "publicsSecondaires": [],
+    "formatsPrincipaux": [
+      "Séjour en groupe accompagné",
+      "Séjour sur mesure"
+    ],
+    "formatsSecondaires": [
+      "Colonie linguistique"
+    ],
+    "langues": [
+      "Anglais"
+    ],
+    "destinations": [
+      "Angleterre",
+      "France"
+    ],
+    "positionnementBudget": [
+      "Milieu de gamme"
+    ],
+    "promesse": "Réussir les épreuves d'anglais aux concours des Grandes Écoles grâce à des séjours linguistiques ciblés."
+  },
+  {
+    "id": "org_05",
+    "nom": "BELANGUE",
+    "typeActeur": "Organisme spécialisé en séjours linguistiques",
+    "publicsPrincipaux": [
+      "Lycéens (15–18 ans)",
+      "Étudiants et jeunes adultes (18–25 ans)",
+      "Adultes (26 ans et plus)"
+    ],
+    "publicsSecondaires": [
+      "Collégiens (11–14 ans)",
+      "Professionnels (26 ans et plus)",
+      "Seniors (55 ans et plus)"
+    ],
+    "formatsPrincipaux": [
+      "École de langue à l'étranger",
+      "Semestre / année scolaire à l'étranger",
+      "Préparation d'examen",
+      "Work & Study / stage / au pair",
+      "Séjour sur mesure",
+      "Voyage scolaire linguistique"
+    ],
+    "formatsSecondaires": [
+      "Summer camp / campus international"
+    ],
+    "langues": [
+      "Anglais",
+      "Espagnol",
+      "Japonais",
+      "Coréen"
+    ],
+    "destinations": [
+      "Angleterre",
+      "Irlande",
+      "Malte",
+      "États-Unis",
+      "Canada",
+      "Australie",
+      "Nouvelle-Zélande",
+      "Afrique du Sud",
+      "Espagne",
+      "Japon",
+      "Corée du Sud",
+      "Pays de Galles"
+    ],
+    "positionnementBudget": [
+      "Milieu de gamme",
+      "Premium / haut de gamme"
+    ],
+    "promesse": "Une expérience sur mesure, profondément humaine, qui marque une vie à jamais."
+  }
+]

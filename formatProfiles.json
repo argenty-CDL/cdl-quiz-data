@@ -1,0 +1,101 @@
+[
+  {
+    "name": "Séjour en groupe accompagné",
+    "publicPrincipal": ["Collégiens (11–14 ans)", "Lycéens (15–18 ans)"],
+    "publicSecondaire": ["Étudiants et jeunes adultes (18–25 ans)"],
+    "encadrement": 4,
+    "immersion": 3.5,
+    "academique": 3,
+    "budget": 2
+  },
+  {
+    "name": "Colonie linguistique",
+    "publicPrincipal": ["Enfants (6–10 ans)", "Collégiens (11–14 ans)"],
+    "publicSecondaire": ["Lycéens (15–18 ans)"],
+    "encadrement": 4,
+    "immersion": 3,
+    "academique": 2,
+    "budget": 2
+  },
+  {
+    "name": "Summer camp / campus international",
+    "publicPrincipal": ["Lycéens (15–18 ans)"],
+    "publicSecondaire": ["Collégiens (11–14 ans)", "Étudiants et jeunes adultes (18–25 ans)"],
+    "encadrement": 4,
+    "immersion": 3.5,
+    "academique": 3,
+    "budget": 3
+  },
+  {
+    "name": "École de langue à l'étranger",
+    "publicPrincipal": ["Étudiants et jeunes adultes (18–25 ans)"],
+    "publicSecondaire": ["Adultes (26 ans et plus)", "Lycéens (15–18 ans)"],
+    "encadrement": 3,
+    "immersion": 4,
+    "academique": 4,
+    "budget": 2.5
+  },
+  {
+    "name": "Immersion en famille",
+    "publicPrincipal": ["Lycéens (15–18 ans)"],
+    "publicSecondaire": ["Étudiants et jeunes adultes (18–25 ans)", "Adultes (26 ans et plus)"],
+    "encadrement": 2.5,
+    "immersion": 5,
+    "academique": 2,
+    "budget": 2
+  },
+  {
+    "name": "Séjour chez le professeur",
+    "publicPrincipal": ["Étudiants et jeunes adultes (18–25 ans)", "Adultes (26 ans et plus)"],
+    "publicSecondaire": ["Lycéens (15–18 ans)", "Seniors (55 ans et plus)"],
+    "encadrement": 4,
+    "immersion": 5,
+    "academique": 5,
+    "budget": 4
+  },
+  {
+    "name": "Échange réciproque en famille",
+    "publicPrincipal": ["Lycéens (15–18 ans)"],
+    "publicSecondaire": ["Collégiens (11–14 ans)"],
+    "encadrement": 3,
+    "immersion": 5,
+    "academique": 1.5,
+    "budget": 1.5
+  },
+  {
+    "name": "Semestre / année scolaire à l'étranger",
+    "publicPrincipal": ["Lycéens (15–18 ans)"],
+    "publicSecondaire": ["Étudiants et jeunes adultes (18–25 ans)"],
+    "encadrement": 3,
+    "immersion": 5,
+    "academique": 4.5,
+    "budget": 4
+  },
+  {
+    "name": "Préparation d'examen",
+    "publicPrincipal": ["Étudiants et jeunes adultes (18–25 ans)", "Adultes (26 ans et plus)"],
+    "publicSecondaire": ["Lycéens (15–18 ans)"],
+    "encadrement": 3,
+    "immersion": 3,
+    "academique": 5,
+    "budget": 2.5
+  },
+  {
+    "name": "Work & Study / stage / au pair",
+    "publicPrincipal": ["Étudiants et jeunes adultes (18–25 ans)"],
+    "publicSecondaire": ["Adultes (26 ans et plus)"],
+    "encadrement": 2.5,
+    "immersion": 5,
+    "academique": 1.5,
+    "budget": 2.5
+  },
+  {
+    "name": "Séjour sur mesure",
+    "publicPrincipal": ["Adultes (26 ans et plus)"],
+    "publicSecondaire": ["Étudiants et jeunes adultes (18–25 ans)", "Seniors (55 ans et plus)"],
+    "encadrement": 3,
+    "immersion": 3,
+    "academique": 3,
+    "budget": 3.5
+  }
+]
